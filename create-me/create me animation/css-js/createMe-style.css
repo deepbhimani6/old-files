@@ -1,170 +1,94 @@
 /* <link href="https://qnssxjbw-5501.inc1.devtunnels.ms/css-js/createMe-style.css" rel="stylesheet" type="text/css"> */
 
-.w-richtext:before,
-.w-richtext:after {
-  display: none;
-}
-
-.sidebar-body {
-  font-size: 24px;
-  line-height: 1.5;
-}
-
-.sidebar-body > * {
-  margin-bottom: 38px;
-}
-
-.sidebar-body > *:last-child {
-  margin-bottom: 0 !important;
-}
-
-.sidebar-body > h3,
-.sidebar-body > h4 {
-  line-height: 1.2;
-  font-weight: 600;
-}
-
-.sidebar-body > h3 {
-  font-size: 32px;
-}
-
-.sidebar-body > h4 {
-  font-size: 28px;
-  margin-bottom: 26px;
-}
-
-.blog-thumbnail-video + p,
-.sidebar-body > figure + p,
-.sidebar-body > figure figcaption {
-  font-size: 16px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  line-height: 1.375;
-}
-
-.sidebar-body > figure > div,
-.sidebar-body > figure img {
-  display: block !important;
-}
-
-.sidebar-body > figure > div {
+.flatpickr-wrapper {
   width: 100%;
 }
 
-.sidebar-body > figure figcaption {
-  text-align: left;
-  opacity: 50%;
-  font-weight: 500;
+.flatpickr-calendar {
+  border: 1px solid #ffffff60;
+  background: #131718;
+  margin-top: 2px;
+  border-radius: 15px;
 }
 
-.sidebar-link:has(.sidebar-link-text.w--current),
-.sidebar-link:has(.sidebar-link-text.active-menu) {
-  color: var(--skyblue);
+.flatpickr-calendar:before,
+.flatpickr-calendar:after {
+  display: none;
 }
 
-.post-pagination-wrapper [fs-list-element="previous-item"] a::before {
-  content: "← Previous Post";
+.flatpickr-prev-month svg,
+.flatpickr-next-month svg {
+  fill: #ffffff80;
+  transition: all 0.2s;
 }
 
-.post-pagination-wrapper [fs-list-element="next-item"] a::before {
-  content: "Next Post →";
+.flatpickr-prev-month:hover svg,
+.flatpickr-next-month:hover svg {
+  fill: white;
 }
 
-@media screen and (max-width: 991px) {
-  .sidebar-body {
-    font-size: 22px;
-  }
-
-  .sidebar-body > * {
-    margin-bottom: 32px;
-  }
-
-  .sidebar-body > h3 {
-    font-size: 30px;
-  }
-
-  .sidebar-body > h4 {
-    font-size: 26px;
-    margin-bottom: 22px;
-  }
-
-  .sidebar-body > ul,
-  .sidebar-body > ol {
-    padding-left: 36px;
-  }
+.flatpickr-month {
+  margin-bottom: 8px;
 }
 
-@media screen and (max-width: 767px) {
-  .sidebar-body {
-    font-size: 20px;
-    line-height: 1.375;
-  }
-
-  .sidebar-body > * {
-    margin-bottom: 26px;
-  }
-
-  .sidebar-body > h3 {
-    font-size: 28px;
-  }
-
-  .sidebar-body > h4 {
-    font-size: 24px;
-    margin-bottom: 18px;
-  }
-
-  .sidebar-body > ul,
-  .sidebar-body > ol {
-    padding-left: 34px;
-  }
-
-  .blog-thumbnail-video + p,
-  .sidebar-body > figure + p,
-  .sidebar-body > figure figcaption {
-    font-size: 14px;
-  }
-
-  .post-pagination-wrapper [fs-list-element="previous-item"] a::before {
-    content: "← Previous";
-  }
-
-  .post-pagination-wrapper [fs-list-element="next-item"] a::before {
-    content: "Next →";
-  }
+.flatpickr-day {
+  transition: all 0.2s;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  height: auto;
+  aspect-ratio: 1;
 }
 
-@media screen and (max-width: 479px) {
-  .sidebar-body {
-    font-size: 18px;
-  }
-
-  .sidebar-body > * {
-    margin-bottom: 20px;
-  }
-
-  .sidebar-body > h3 {
-    font-size: 26px;
-  }
-
-  .sidebar-body > h4 {
-    font-size: 22px;
-    margin-bottom: 14px;
-  }
-
-  .sidebar-body > ul,
-  .sidebar-body > ol {
-    padding-left: 30px;
-  }
-
-  .blog-thumbnail-video + p,
-  .sidebar-body > figure + p,
-  .sidebar-body > figure figcaption {
-    font-size: 12px;
-  }
+.flatpickr-day.today {
+  background-color: #ffffff20;
+  border-color: #ffffff80;
 }
 
-@media screen and (max-width: 767px) and (min-width: 480px) {
-  .sidebar-body .modality-heading-wrapper {
-    grid-column: span 2;
+.flatpickr-days:has(.flatpickr-day.selected) .flatpickr-day.today {
+  background-color: transparent;
+}
+
+.flatpickr-day:hover,
+.flatpickr-day.selected {
+  background-color: #ffffff20 !important;
+  color: white !important;
+}
+
+.flatpickr-day:hover {
+  border-color: transparent !important;
+}
+
+.flatpickr-day.selected {
+  border-color: white !important;
+}
+
+@media (max-width: 767px) {
+  .flatpickr-calendar.static {
+    width: 100% !important;
+    max-width: 275px;
+    left: 0;
+    right: auto;
+  }
+
+  .flatpickr-innerContainer,
+  .flatpickr-rContainer,
+  .flatpickr-days,
+  .dayContainer {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .flatpickr-calendar .dayContainer {
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+    flex-shrink: 0 !important;
+  }
+
+  .flatpickr-day {
+    flex: 0 0 calc(100% / 7);
+    max-width: none;
   }
 }
